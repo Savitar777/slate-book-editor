@@ -1,0 +1,138 @@
+import type { PlotTemplate } from './plotting-types';
+
+/**
+ * Built-in Plot Structure Templates - Part 1: Classic & Genre
+ */
+
+export const PLOT_TEMPLATES: PlotTemplate[] = [
+  // THREE-ACT STRUCTURE
+  {
+    id: 'three-act',
+    name: 'Three-Act Structure',
+    description: 'The foundational storytelling structure. Setup, Confrontation, Resolution.',
+    category: 'classic',
+    origin: 'Aristotle / Syd Field',
+    tags: ['universal', 'beginner-friendly'],
+    isBuiltIn: true,
+    beats: [
+      { id: '3a-1', name: 'Opening Image', description: 'Snapshot of protagonist\'s world before the story', act: 1, targetPercentage: 1, isRequired: false, tips: ['Show ordinary world', 'Establish tone'] },
+      { id: '3a-2', name: 'Setup', description: 'Introduce protagonist, their world, and desires', act: 1, targetPercentage: 10, isRequired: true, tips: ['Establish stakes', 'Show character flaws'] },
+      { id: '3a-3', name: 'Inciting Incident', description: 'Event that disrupts the protagonist\'s world', act: 1, targetPercentage: 12, isRequired: true, tips: ['Must be external', 'Forces a decision'] },
+      { id: '3a-4', name: 'First Plot Point', description: 'Protagonist commits to journey - no turning back', act: 1, targetPercentage: 25, isRequired: true, tips: ['Ends Act 1', 'Raises stakes'] },
+      { id: '3a-5', name: 'Rising Action', description: 'Protagonist faces escalating obstacles', act: 2, targetPercentage: 35, isRequired: true, tips: ['Each obstacle bigger'] },
+      { id: '3a-6', name: 'Midpoint', description: 'Major revelation or reversal', act: 2, targetPercentage: 50, isRequired: true, tips: ['False victory or defeat'] },
+      { id: '3a-7', name: 'Complications', description: 'Things get worse, allies may betray', act: 2, targetPercentage: 65, isRequired: true, tips: ['Strip away support'] },
+      { id: '3a-8', name: 'Second Plot Point', description: 'All is lost moment - lowest point', act: 2, targetPercentage: 75, isRequired: true, tips: ['Ends Act 2'] },
+      { id: '3a-9', name: 'Climax', description: 'Final confrontation with antagonist', act: 3, targetPercentage: 85, isRequired: true, tips: ['Maximum stakes'] },
+      { id: '3a-10', name: 'Resolution', description: 'New equilibrium established', act: 3, targetPercentage: 95, isRequired: true, tips: ['Show change'] },
+    ],
+  },
+  // HERO'S JOURNEY
+  {
+    id: 'heros-journey',
+    name: "Hero's Journey",
+    description: 'Joseph Campbell\'s monomyth - universal story pattern across cultures.',
+    category: 'classic',
+    origin: 'Joseph Campbell',
+    tags: ['mythology', 'fantasy', 'adventure'],
+    isBuiltIn: true,
+    beats: [
+      { id: 'hj-1', name: 'Ordinary World', description: 'Hero\'s normal life before adventure', act: 1, targetPercentage: 5, isRequired: true, tips: ['Show what hero stands to lose'] },
+      { id: 'hj-2', name: 'Call to Adventure', description: 'Challenge or quest presented', act: 1, targetPercentage: 10, isRequired: true, tips: ['Disrupts status quo'] },
+      { id: 'hj-3', name: 'Refusal of the Call', description: 'Hero hesitates or refuses', act: 1, targetPercentage: 15, isRequired: false, tips: ['Shows fear or doubt'] },
+      { id: 'hj-4', name: 'Meeting the Mentor', description: 'Hero gains guidance or magical aid', act: 1, targetPercentage: 20, isRequired: true, tips: ['Provides wisdom, not solutions'] },
+      { id: 'hj-5', name: 'Crossing the Threshold', description: 'Hero enters Special World', act: 1, targetPercentage: 25, isRequired: true, tips: ['Point of no return'] },
+      { id: 'hj-6', name: 'Tests, Allies, Enemies', description: 'Hero learns rules of Special World', act: 2, targetPercentage: 35, isRequired: true, tips: ['Form alliances'] },
+      { id: 'hj-7', name: 'Approach to Inmost Cave', description: 'Hero prepares for major challenge', act: 2, targetPercentage: 45, isRequired: true, tips: ['Planning phase'] },
+      { id: 'hj-8', name: 'Ordeal', description: 'Hero faces greatest fear', act: 2, targetPercentage: 50, isRequired: true, tips: ['Death and rebirth'] },
+      { id: 'hj-9', name: 'Reward', description: 'Hero claims treasure', act: 2, targetPercentage: 60, isRequired: true, tips: ['Physical or spiritual'] },
+      { id: 'hj-10', name: 'The Road Back', description: 'Hero returns but faces consequences', act: 3, targetPercentage: 75, isRequired: true, tips: ['Chase scenes'] },
+      { id: 'hj-11', name: 'Resurrection', description: 'Final dangerous encounter', act: 3, targetPercentage: 85, isRequired: true, tips: ['True self emerges'] },
+      { id: 'hj-12', name: 'Return with Elixir', description: 'Hero brings boon to ordinary world', act: 3, targetPercentage: 95, isRequired: true, tips: ['Full circle'] },
+    ],
+  },
+  // SAVE THE CAT
+  {
+    id: 'save-the-cat',
+    name: 'Save the Cat! Beat Sheet',
+    description: 'Blake Snyder\'s 15-beat structure for screenplays and novels.',
+    category: 'screenplay',
+    origin: 'Blake Snyder',
+    tags: ['screenplay', 'commercial', 'popular'],
+    isBuiltIn: true,
+    beats: [
+      { id: 'stc-1', name: 'Opening Image', description: 'Visual that sets tone and starting point', act: 1, targetPercentage: 1, isRequired: true, tips: ['Before snapshot'] },
+      { id: 'stc-2', name: 'Theme Stated', description: 'Someone states the theme', act: 1, targetPercentage: 5, isRequired: true, tips: ['Often subtle'] },
+      { id: 'stc-3', name: 'Setup', description: 'Introduce hero and stakes', act: 1, targetPercentage: 10, isRequired: true, tips: ['Six things that need fixing'] },
+      { id: 'stc-4', name: 'Catalyst', description: 'Life-changing moment', act: 1, targetPercentage: 12, isRequired: true, tips: ['Cannot be ignored'] },
+      { id: 'stc-5', name: 'Debate', description: 'Hero doubts and fears', act: 1, targetPercentage: 18, isRequired: true, tips: ['Last chance to turn back'] },
+      { id: 'stc-6', name: 'Break into Two', description: 'Hero enters Act 2 world', act: 1, targetPercentage: 25, isRequired: true, tips: ['Must be hero\'s choice'] },
+      { id: 'stc-7', name: 'B Story', description: 'Love story or helper character', act: 2, targetPercentage: 30, isRequired: true, tips: ['Carries theme'] },
+      { id: 'stc-8', name: 'Fun and Games', description: 'Promise of the premise', act: 2, targetPercentage: 38, isRequired: true, tips: ['Trailer moments'] },
+      { id: 'stc-9', name: 'Midpoint', description: 'False victory or defeat', act: 2, targetPercentage: 50, isRequired: true, tips: ['Stakes raised'] },
+      { id: 'stc-10', name: 'Bad Guys Close In', description: 'Pressures mount', act: 2, targetPercentage: 62, isRequired: true, tips: ['Team falls apart'] },
+      { id: 'stc-11', name: 'All Is Lost', description: 'Opposite of Midpoint', act: 2, targetPercentage: 75, isRequired: true, tips: ['Whiff of death'] },
+      { id: 'stc-12', name: 'Dark Night of the Soul', description: 'Hero wallows in hopelessness', act: 2, targetPercentage: 78, isRequired: true, tips: ['Before epiphany'] },
+      { id: 'stc-13', name: 'Break into Three', description: 'Solution found', act: 3, targetPercentage: 80, isRequired: true, tips: ['A and B stories cross'] },
+      { id: 'stc-14', name: 'Finale', description: 'Hero proves transformation', act: 3, targetPercentage: 88, isRequired: true, tips: ['Dispatch bad guys'] },
+      { id: 'stc-15', name: 'Final Image', description: 'Opposite of Opening Image', act: 3, targetPercentage: 99, isRequired: true, tips: ['Proof of change'] },
+    ],
+  },
+  // SNOWFLAKE METHOD
+  {
+    id: 'snowflake',
+    name: 'Snowflake Method',
+    description: 'Randy Ingermanson\'s method - simple to complex design.',
+    category: 'classic',
+    origin: 'Randy Ingermanson',
+    tags: ['planning', 'design-first', 'novels'],
+    isBuiltIn: true,
+    beats: [
+      { id: 'sf-1', name: 'One-Sentence Summary', description: 'Story in 15 words or less', act: 1, targetPercentage: 0, isRequired: true, tips: ['No names', 'Big picture'] },
+      { id: 'sf-2', name: 'One-Paragraph Summary', description: 'Five sentences: setup, 3 disasters, ending', act: 1, targetPercentage: 5, isRequired: true, tips: ['Each disaster raises stakes'] },
+      { id: 'sf-3', name: 'First Disaster', description: 'First setback from external circumstances', act: 1, targetPercentage: 25, isRequired: true, tips: ['End of Act 1'] },
+      { id: 'sf-4', name: 'Second Disaster', description: 'Second setback from protagonist\'s actions', act: 2, targetPercentage: 50, isRequired: true, tips: ['Self-inflicted wound'] },
+      { id: 'sf-5', name: 'Third Disaster', description: 'Third setback that ends all hope', act: 2, targetPercentage: 75, isRequired: true, tips: ['All is lost'] },
+      { id: 'sf-6', name: 'Resolution', description: 'How protagonist overcomes final disaster', act: 3, targetPercentage: 90, isRequired: true, tips: ['Growth enables success'] },
+    ],
+  },
+  // SEVEN POINT
+  {
+    id: 'seven-point',
+    name: 'Seven-Point Story Structure',
+    description: 'Dan Wells\' simple structure focusing on turning points.',
+    category: 'classic',
+    origin: 'Dan Wells',
+    tags: ['simple', 'flexible', 'genre-fiction'],
+    isBuiltIn: true,
+    beats: [
+      { id: '7p-1', name: 'Hook', description: 'Starting state - opposite of Resolution', act: 1, targetPercentage: 1, isRequired: true, tips: ['Mirror of ending'] },
+      { id: '7p-2', name: 'Plot Turn 1', description: 'Introduces conflict', act: 1, targetPercentage: 15, isRequired: true, tips: ['World changes'] },
+      { id: '7p-3', name: 'Pinch Point 1', description: 'Show antagonist\'s power', act: 2, targetPercentage: 35, isRequired: true, tips: ['Raise stakes'] },
+      { id: '7p-4', name: 'Midpoint', description: 'Reaction to action shift', act: 2, targetPercentage: 50, isRequired: true, tips: ['Character commits'] },
+      { id: '7p-5', name: 'Pinch Point 2', description: 'Antagonist at maximum power', act: 2, targetPercentage: 65, isRequired: true, tips: ['Seems unwinnable'] },
+      { id: '7p-6', name: 'Plot Turn 2', description: 'Final piece to succeed obtained', act: 2, targetPercentage: 80, isRequired: true, tips: ['Enables climax'] },
+      { id: '7p-7', name: 'Resolution', description: 'Ending state - character changed', act: 3, targetPercentage: 95, isRequired: true, tips: ['Opposite of Hook'] },
+    ],
+  },
+  // STORY CIRCLE
+  {
+    id: 'story-circle',
+    name: 'Dan Harmon\'s Story Circle',
+    description: 'Simplified Hero\'s Journey in 8 steps.',
+    category: 'classic',
+    origin: 'Dan Harmon',
+    tags: ['tv', 'comedy', 'compact'],
+    isBuiltIn: true,
+    beats: [
+      { id: 'sc-1', name: '1. You', description: 'Character in zone of comfort', act: 1, targetPercentage: 5, isRequired: true, tips: ['Status quo'] },
+      { id: 'sc-2', name: '2. Need', description: 'But they want something', act: 1, targetPercentage: 12, isRequired: true, tips: ['Conscious want'] },
+      { id: 'sc-3', name: '3. Go', description: 'Enter unfamiliar situation', act: 1, targetPercentage: 25, isRequired: true, tips: ['New rules'] },
+      { id: 'sc-4', name: '4. Search', description: 'Adapt to it', act: 2, targetPercentage: 38, isRequired: true, tips: ['Learning curve'] },
+      { id: 'sc-5', name: '5. Find', description: 'Get what they wanted', act: 2, targetPercentage: 50, isRequired: true, tips: ['Midpoint victory'] },
+      { id: 'sc-6', name: '6. Take', description: 'Pay heavy price', act: 2, targetPercentage: 65, isRequired: true, tips: ['Sacrifice'] },
+      { id: 'sc-7', name: '7. Return', description: 'Go back to where started', act: 3, targetPercentage: 80, isRequired: true, tips: ['Road back'] },
+      { id: 'sc-8', name: '8. Change', description: 'Now capable of change', act: 3, targetPercentage: 95, isRequired: true, tips: ['Theme proven'] },
+    ],
+  },
+];

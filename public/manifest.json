@@ -1,0 +1,27 @@
+{
+  "name": "Slate",
+  "short_name": "Slate",
+  "description": "Write and format beautiful books. All-in-one book writing and formatting studio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#3b82f6",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "New Manuscript",
+      "url": "/books?action=new",
+      "description": "Create a new manuscript"
+    }
+  ]
+}
